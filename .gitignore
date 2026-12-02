@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Downloaded MediaPipe model (auto-downloaded on first run)
+hand_landmarker.task
+*.download
+
+# Logs & OS/IDE files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
