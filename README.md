@@ -69,8 +69,8 @@ Unlike basic synchronous OpenCV scripts that stutter at 15–20 FPS, this projec
 
 1. Clone this repository:
    ```powershell
-   git clone https://github.com/<your-username>/hand_tracking_tiktok.git
-   cd hand_tracking_tiktok
+   git clone https://github.com/Ihzaanandar/tiktok-hand-tracking-effects.git
+   cd tiktok-hand-tracking-effects
    ```
 2. Double-click **`setup.bat`** to create `.venv` and install dependencies.
 3. Double-click **`run.bat`** to launch in TikTok 9:16 portrait mode.
